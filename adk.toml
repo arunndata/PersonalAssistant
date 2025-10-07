@@ -1,0 +1,9 @@
+[project]
+name = "card_manager_adk"
+description = "Multi-agent card manager system built with Google ADK"
+version = "0.1.0"
+
+[agents.main]
+entry = "agents.main_agent:supervisor_agent"
+model = "gemini-2.5-pro"
+
