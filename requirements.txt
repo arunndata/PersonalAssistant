@@ -2,3 +2,9 @@ google-generativeai
 google-adk
 dateparser
 poetry
+fastapi
+uvicorn
+pydantic
+sqlalchemy
+psycopg2-binary
+schedule

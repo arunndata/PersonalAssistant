@@ -1,8 +1,7 @@
 """Summary Agent — provides stats on cards."""
 
 from google.adk import Agent
-
-from tools.card_database import CardDatabaseTool
+from tools.card_database_postgres import CardDatabaseTool
 from . import prompt
 
 MODEL = "gemini-2.5-pro"
